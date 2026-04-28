@@ -1,6 +1,5 @@
 Đặng Tuấn Anh / kaydu.07
 
-## 🌟 About Me:
 -  Fullstack web dev — frontend, backend đều chơi
 -  Đang đào sâu React, Next.js, Cloud
 -  Học thêm JS, TS, Python, Node.js, MongoDB
